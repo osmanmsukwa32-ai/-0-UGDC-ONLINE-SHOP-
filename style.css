@@ -1,0 +1,461 @@
+
+/* =====================================
+   UGDC PROJECT 05 - ONLINE SHOP
+   MAIN CSS DESIGN
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 5%;
+    background: #071b35;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e9ad37;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#navbar a:hover {
+    color: #e9ad37;
+}
+
+.cart-link {
+    background: #e9ad37;
+    color: #071b35 !important;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.menu-btn {
+    display: none;
+    background: #e9ad37;
+    color: #071b35;
+    border: none;
+    padding: 8px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 500px;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(7,27,53,0.75), rgba(7,27,53,0.75)),
+        url("../images/hero.jpg") center/cover no-repeat;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #e9ad37;
+    color: #071b35;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* GENERAL SECTION HEADINGS */
+
+.about,
+.categories,
+.shop,
+.cart,
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2,
+.categories h2,
+.shop h2,
+.cart h2,
+.contact h2 {
+    color: #071b35;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #555;
+}
+
+/* CATEGORIES */
+
+.category-container {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+    border-bottom: 4px solid #e9ad37;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.category-card h3 {
+    color: #071b35;
+    margin-bottom: 10px;
+}
+
+/* PRODUCTS */
+
+.shop {
+    background: white;
+}
+
+.product-container {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: #f5f7fa;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h3 {
+    color: #071b35;
+    margin: 15px 5px 8px;
+}
+
+.product-card p {
+    color: #b8860b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button,
+.cart button {
+    padding: 11px 18px;
+    background: #071b35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.product-card button:hover,
+.cart button:hover {
+    background: #e9ad37;
+    color: #071b35;
+}
+
+/* SHOPPING CART */
+
+.cart {
+    background: #eef1f5;
+}
+
+#cartItems {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.cart h3 {
+    color: #071b35;
+    margin: 20px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #071b35;
+    color: white;
+}
+
+.contact h2 {
+    color: #e9ad37;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #041020;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .category-container,
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    #navbar {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: #071b35;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #navbar.active {
+        display: flex;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .category-container,
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* =====================================
+   UGDC ONLINE SHOP - CHECKOUT DESIGN
+===================================== */
+
+.checkout {
+    padding: 60px 20px;
+    background: #f5f7fa;
+    text-align: center;
+}
+
+.checkout h2 {
+    color: #071b35;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.checkout > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#checkoutForm {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#checkoutForm input,
+#checkoutForm select,
+#checkoutForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#checkoutForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#checkoutForm button {
+    width: 100%;
+    padding: 14px;
+    background: #071b35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#checkoutForm button:hover {
+    background: #e9ad37;
+    color: #071b35;
+}
+
+/* PRODUCT SEARCH */
+
+.search-box {
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #071b35;
+    border-radius: 7px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #e9ad37;
+}
+
+/* =====================================
+   PRODUCT DETAILS DESIGN
+===================================== */
+
+.product-details {
+    padding: 60px 20px;
+    text-align: center;
+    background: #eef1f5;
+}
+
+.product-details h2 {
+    color: #071b35;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#productInfo {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    border-top: 5px solid #e9ad37;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#productInfo h3 {
+    color: #071b35;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+#productInfo h4 {
+    color: #b8860b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+#productInfo p {
+    color: #555;
+    line-height: 1.7;
+}
